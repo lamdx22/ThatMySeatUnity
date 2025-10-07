@@ -1,0 +1,32 @@
+ {
+	"DGift_1": {
+		"CodeName": "DGift_1",
+		"Rewards": {
+			"Gold": 10
+		}
+	},
+	"DGift_2": {
+		"CodeName": "DGift_2",
+		"Rewards": {
+			"Gold": 60
+		}
+	},
+	"DGift_3": {
+		"CodeName": "DGift_3",
+		"Rewards": {
+			"Hint": 1
+		}
+	},
+	"DGift_4": {
+		"CodeName": "DGift_4",
+		"Rewards": {
+			"Eraser": 1
+		}
+	},
+	"DGift_5": {
+		"CodeName": "DGift_5",
+		"Rewards": {
+		"TheLucUnlimit": 1800
+		}
+	}
+}

@@ -1,0 +1,257 @@
+{
+  "PrefixIAP": {
+    "PrefixIAP": {
+      "StoreId": "hiker.thatmyseat"
+    }
+  },
+  "FreeAds": {
+    "FreeHeart": {
+      "Content": {
+        "TheLuc": 1
+      }
+    },
+    "DailyReward": {
+      "Content": {
+        "Gold": 50
+      }
+    }
+  },
+  "Offers": {
+    "WelcomePack": {
+      "Content": {
+        "AVA_Amber": 1,
+        "FR_car": 1,
+        "Hint": 3,
+        "Eraser": 3,
+        "Gold": 500
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Stock": 1,
+      "Price": "$1.99",
+      "StoreId": "welcome_pack"
+    },
+    "SquidPack": {
+      "Content": {
+        "AVA_Seong": 1,
+        "AVA_Cho": 1,
+        "AVA_The Leader": 1,
+        "AVA_VIP Lion": 1,
+        "AVA_VIP Deer": 1,
+        "FR_squid_1": 1,
+        "Hint": 5,
+        "Eraser": 5,
+        "Gold": 3000
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Stock": 1,
+      "Price": "$9.99",
+      "StoreId": "squid_pack"
+    },
+    "DragonPack": {
+      "Content": {
+        "AVA_Dany": 1,
+        "AVA_Joen": 1,
+        "AVA_Tyreon": 1,
+        "AVA_Blagon": 1,
+        "AVA_Aria": 1,
+        "FR_got_1": 1,
+        "Hint": 5,
+        "Eraser": 5,
+        "Gold": 3000
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Stock": 1,
+      "Price": "$9.99",
+      "StoreId": "dragon_pack"
+    },
+    "NewYearPack": {
+      "Content": {
+        "AVA_Greegon": 1,
+        "AVA_Yellogon": 1,
+        "FR_tet": 1,
+        "Hint": 2,
+        "Eraser": 3,
+        "Gold": 2026
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Stock": 1,
+      "Price": "$7.99",
+      "StoreId": "new_year_pack"
+    },
+    "HalloweenPack": {
+      "Content": {
+        "AVA_Logan": 1,
+        "AVA_Andrea": 1,
+        "FR_halloween": 1,
+        "Hint": 3,
+        "Eraser": 2,
+        "Gold": 3110
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Stock": 1,
+      "Price": "$7.99",
+      "StoreId": "halloween_pack"
+    },
+    "ChristmasPack": {
+      "Content": {
+        "AVA_Virginia": 1,
+        "AVA_Walter": 1,
+        "FR_christmas": 1,
+        "Hint": 2,
+        "Eraser": 3,
+        "Gold": 2412
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Stock": 1,
+      "Price": "$7.99",
+      "StoreId": "christmas_pack"
+    },
+    "ValentinePack": {
+      "Content": {
+        "AVA_Lori": 1,
+        "AVA_Martha": 1,
+        "FR_valentine": 1,
+        "Hint": 4,
+        "Eraser": 4,
+        "Gold": 1402
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Stock": 1,
+      "Price": "$7.99",
+      "StoreId": "valentine_pack"
+    },
+    "InspectorPack": {
+      "Content": {
+        "FR_school": 1,
+        "Hint": 2,
+        "Eraser": 2,
+        "Gold": 1000
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Price": "$4.99",
+      "StoreId": "inspector_pack"
+    },
+    "DetectivePack": {
+      "Content": {
+        "FR_restaurant": 1,
+        "Hint": 4,
+        "Eraser": 4,
+        "Gold": 3000,
+        "NoAds": 10000000000,
+        "TheLucUnlimit": 7200
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Price": "$9.99",
+      "StoreId": "detective_pack"
+    },
+    "AgentPack": {
+      "Content": {
+        "FR_movie": 1,
+        "Hint": 8,
+        "Eraser": 8,
+        "Gold": 6000,
+        "NoAds": 10000000000,
+        "TheLucUnlimit": 43200
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Price": "$19.99",
+      "StoreId": "agent_pack"
+    },
+    "MasterPack": {
+      "Content": {
+        "FR_marry": 1,
+        "Hint": 20,
+        "Eraser": 20,
+        "Gold": 15000,
+        "NoAds": 10000000000,
+        "TheLucUnlimit": 172800
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Price": "$39.99",
+      "StoreId": "master_pack"
+    },
+    "GiantPack": {
+      "Content": {
+        "FR_opera": 1,
+        "Hint": 50,
+        "Eraser": 50,
+        "Gold": 40000,
+        "NoAds": 10000000000,
+        "TheLucUnlimit": 604800
+      },
+      "Bonus": 0,
+      "IsNonConsum": false,
+      "Price": "$99.99",
+      "StoreId": "giant_pack"
+    },
+    "NoAdsBundle": {
+      "Content": {
+        "NoAds": 10000000000
+      },
+      "Bonus": 0,
+      "IsNonConsum": true,
+      "Stock": 1,
+      "Price": "$5.99",
+      "StoreId": "no_ads_bundle"
+    },
+    "GoldPack1": {
+      "Content": {
+        "Gold": 300
+      },
+      "Bonus": 0,
+      "Price": "$0.99",
+      "StoreId": "gold_pack_1"
+    },
+    "GoldPack2": {
+      "Content": {
+        "Gold": 1600
+      },
+      "Bonus": 0,
+      "Price": "$4.99",
+      "StoreId": "gold_pack_2"
+    },
+    "GoldPack3": {
+      "Content": {
+        "Gold": 3600
+      },
+      "Bonus": 0,
+      "Price": "$9.99",
+      "StoreId": "gold_pack_3"
+    },
+    "GoldPack4": {
+      "Content": {
+        "Gold": 8000
+      },
+      "Bonus": 0,
+      "Price": "$19.99",
+      "StoreId": "gold_pack_4"
+    },
+    "GoldPack5": {
+      "Content": {
+        "Gold": 18000
+      },
+      "Bonus": 0,
+      "Price": "$39.99",
+      "StoreId": "gold_pack_5"
+    },
+    "GoldPack6": {
+      "Content": {
+        "Gold": 55000
+      },
+      "Bonus": 0,
+      "Price": "$99.99",
+      "StoreId": "gold_pack_6"
+    }
+  }
+}

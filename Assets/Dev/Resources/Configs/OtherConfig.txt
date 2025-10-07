@@ -1,0 +1,156 @@
+{
+	"LevelMax": 100,
+	"GetMoreTime": 60,
+	"HomeLevelRequire": 0,
+	"RestorePacks": ["removeadinfi", "notimer"],
+	"IntersAdsCooldown": 45,
+	"AppOpenAdsCooldown": 45,
+	"SuggestHintInterval": 15,
+	"ExtraLifeLevelRequire": 10,
+    "GoldPricePlayOn": 300,
+    "GoldPriceStoryUnlock": 400,
+	"TimeBasedValues" : [
+        {
+            "Name" : "TheLuc",
+            "MaxValue" : 5,
+            "RegenPerHour" : 6
+        }
+    ],
+    "StartResources" : {
+        "Gold" : 300,
+        "TheLuc": 5
+    },
+	"FeatureLevelRequires": 
+	{
+
+		"Shop": 2,
+		"Hint": 5,
+		"Profile": 6,
+		"ExtraLife": 9,
+		"Eraser": 9,
+		"RemoveADS": 10,
+		"DailyGift": 10,
+		"Stories": 11,
+		"TreasureClimb": 16
+	},
+  "DefaultAvatar": [
+    "Larry",
+    "Adam",
+    "Clint",
+	
+	"Heather",
+    "James",
+    "Joe",
+	
+	"Abigail",
+    "Alan",
+    "Andrew",
+	
+	"Aaron",
+	"Abraham",
+    "Albert",
+	
+	"Alice",
+	"Amy",	
+	"Ann",
+	
+	"Benjamin",
+	"Betty",
+    "Brittany",
+	
+	"Bryan",
+	"Elsa",
+    "George",
+	
+	"Janice",
+	"Jeffrey",
+    "Jerry",
+	
+	"Jesse",
+	"Kayla",
+    "Mikey",
+	
+	"Sophia",
+	"Tommy",
+    "Zachary"
+  ],
+  "DefaultFrame": [
+    "FR_blue"
+  ],
+  "ReserveNames": [
+    "TBA",
+    "---",
+    "-----",
+    "???",
+    "?????"
+  ],
+  "LevelsMode":[
+    0,0,0,0,0,1,0,0,0,2,0,0,0,0,1,0,0,0,0,1,0,0,0,0,2,0,0,0,0,1,0,0,0,0,1,0,0,0,0,2,0,0,0,0,1,0,0,0,0,2,0,0,0,0,1,0,0,0,0,1,0,0,0,0,2,0,0,0,0,1,0,0,0,0,2,0,0,0,0,1,0,0,0,0,2,0,0,0,0,1,0,0,0,0,2,0,0,0,0,1
+  ],
+  "LevelRewards":[
+    20,30,30
+  ],
+  "AvaUnlockByLevels":{
+	"Level_5": {
+		"AVA_Marilyn": 1
+	},
+	"Level_10": {
+		"AVA_Martin": 1
+	},
+	"Level_20": {
+		"AVA_Kathryn": 1
+	},
+	"Level_30": {
+		"AVA_Tiffany": 1
+	},
+	"Level_40": {
+		"AVA_Morgan": 1
+	},
+	"Level_50": {
+
+		"AVA_Charles": 1
+
+	},
+	"Level_60": {
+		"AVA_Timothy": 1
+	},
+	"Level_70": {
+
+		"AVA_Doris": 1
+
+	},
+	"Level_80": {
+		"AVA_Tyler": 1
+	},
+	"Level_90": {
+		"AVA_Julie": 1
+	},
+	"Level_100": {
+
+		"AVA_Jessica": 1
+
+	}
+  },
+  "TreasureLevel": 7,
+  "TreasureGold": 3000,
+  "TreasurePlayer": 100,
+  "TreasureMinPlayer": 10,
+  
+  "GoldPriceRefillTheLuc": 250,
+  
+  "GoldPriceBuyHintMore": 450,
+  "HintMoreByGold": {
+	"Hint": 3
+  },
+  "HintMoreByAd": {
+	"Hint": 1
+  },
+  
+  "GoldPriceBuyEraserMore": 600,
+  "EraserMoreByGold": {
+	"Eraser": 3
+  },
+  "EraserMoreByAd": {
+	"Eraser": 1
+  }
+}

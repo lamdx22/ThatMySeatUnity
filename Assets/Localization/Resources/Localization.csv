@@ -1,0 +1,161 @@
+KEY,English,French,German,Spanish,Portuguese,Russian,Italian,Vietnamese,Korean,Japanese,Chinese,Thai,Turkish,Indonesian
+English,English,English,English,English,English,English,English,English,English,English,English,English,English,English
+French,Français,Français,Français,Français,Français,Français,Français,Français,Français,Français,Français,Français,Français,Français
+German,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch,Deutsch
+Spanish,Español,Español,Español,Español,Español,Español,Español,Español,Español,Español,Español,Español,Español,Español
+Portuguese,Português,Português,Português,Português,Português,Português,Português,Português,Português,Português,Português,Português,Português,Português
+Russian,Pусский,Pусский,Pусский,Pусский,Pусский,Pусский,Pусский,Pусский,Pусский,Pусский,Pусский,Pусский,Pусский,Pусский
+Italian,Italiano,Italiano,Italiano,Italiano,Italiano,Italiano,Italiano,Italiano,Italiano,Italiano,Italiano,Italiano,Italiano,Italiano
+Vietnamese,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt,Tiếng Việt
+Korean,한국어,한국어,한국어,한국어,한국어,한국어,한국어,한국어,한국어,한국어,한국어,한국어,한국어,한국어
+Japanese,日本語,日本語,日本語,日本語,日本語,日本語,日本語,日本語,日本語,日本語,日本語,日本語,日本語,日本語
+Chinese,中文,中文,中文,中文,中文,中文,中文,中文,中文,中文,中文,中文,中文,中文
+Thai,ไทย,ไทย,ไทย,ไทย,ไทย,ไทย,ไทย,ไทย,ไทย,ไทย,ไทย,ไทย,ไทย,ไทย
+Turkish,Türk,Türk,Türk,Türk,Türk,Türk,Türk,Türk,Türk,Türk,Türk,Türk,Türk,Türk
+Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian,Indonesian
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+StoryLevelUnlock,Pass level {0} to unlock,Passez le niveau {0} pour débloquer,"Bestehe Level {0}, um es freizuschalten",Pasa el nivel {0} para desbloquear,Passe o nível {0} para desbloquear,"Пройдите уровень {0}, чтобы разблокировать",Supera il livello {0} per sbloccare,Vượt qua cấp {0} để mở khóa,레벨 {0}을(를) 클리어하여 잠금 해제,レベル{0}をクリアして解除,通过第 {0} 关解锁,ผ่านด่าน {0} เพื่อปลดล็อก,Kilidi açmak için {0}. seviyeyi geçin,Lewati level {0} untuk membuka
+S1,The Survival Games,Les Jeux de Survie,Die Überlebensspiele,Los Juegos de Supervivencia,Os Jogos de Sobrevivência,Игры на выживание,I Giochi di Sopravvivenza,Trò Chơi Sinh Tồn,서바이벌 게임,サバイバルゲーム,生存游戏,เกมเอาชีวิตรอด,Hayatta Kalma Oyunları,Permainan Bertahan Hidup
+S2,Winter is Coming,L'hiver arrive,Der Winter naht,Se acerca el invierno,O inverno está chegando,Зима близко,L'inverno sta arrivando,Mùa đông đang đến,겨울이 오고 있다,冬が来る,冬天来了,ฤดูหนาวกำลังมา,Kış geliyor,Musim dingin akan datang
+S3,Coming soon,Bientôt disponible,Demnächst,Próximamente,Em breve,Скоро,In arrivo,Sắp ra mắt,곧 출시 예정,近日公開,即将推出,เร็วๆ นี้,Yakında,Segera hadir
+S4,Coming soon,Bientôt disponible,Demnächst,Próximamente,Em breve,Скоро,In arrivo,Sắp ra mắt,곧 출시 예정,近日公開,即将推出,เร็วๆ นี้,Yakında,Segera hadir
+S5,Coming soon,Bientôt disponible,Demnächst,Próximamente,Em breve,Скоро,In arrivo,Sắp ra mắt,곧 출시 예정,近日公開,即将推出,เร็วๆ นี้,Yakında,Segera hadir
+S6,Coming soon,Bientôt disponible,Demnächst,Próximamente,Em breve,Скоро,In arrivo,Sắp ra mắt,곧 출시 예정,近日公開,即将推出,เร็วๆ นี้,Yakında,Segera hadir
+S7,Coming soon,Bientôt disponible,Demnächst,Próximamente,Em breve,Скоро,In arrivo,Sắp ra mắt,곧 출시 예정,近日公開,即将推出,เร็วๆ นี้,Yakında,Segera hadir
+S8,Coming soon,Bientôt disponible,Demnächst,Próximamente,Em breve,Скоро,In arrivo,Sắp ra mắt,곧 출시 예정,近日公開,即将推出,เร็วๆ นี้,Yakında,Segera hadir
+S9,Coming soon,Bientôt disponible,Demnächst,Próximamente,Em breve,Скоро,In arrivo,Sắp ra mắt,곧 출시 예정,近日公開,即将推出,เร็วๆ นี้,Yakında,Segera hadir
+S10,Coming soon,Bientôt disponible,Demnächst,Próximamente,Em breve,Скоро,In arrivo,Sắp ra mắt,곧 출시 예정,近日公開,即将推出,เร็วๆ นี้,Yakında,Segera hadir
+,,,,,,,,,,,,,,
+LockShortStory,Complete ep.{0},Terminez l'épisode {0},Beende Episode {0},Completa el episodio {0},Complete o episódio {0},Завершите эпизод {0},Completa l'episodio {0},Hoàn thành tập {0},에피소드 1 완료,エピソード1を完了,完成第1集,ทำตอนที่ 1 ให้เสร็จ,Bölüm 1'i tamamla,Selesaikan episode 1
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+Use_Hint,Choose a slot,Choisissez un emplacement,Wählen Sie einen Slot,Elige un espacio,Escolha um slot,Выберите слот,Scegli uno slot,Chọn một ô,슬롯을 선택하세요,スロットを選んでください,选择一个槽位,เลือกช่อง,Bir yuva seç,Pilih slot
+Use_Eraser,Choose a clue,Choisissez un indice,Wähle einen Hinweis,Elige una pista,Escolha uma pista,Выберите подсказку,Scegli un indizio,Chọn một gợi ý,단서를 선택하세요,手がかりを選んでください,选择一个线索,เลือกคำใบ้,Bir ipucu seç,Pilih sebuah petunjuk
+SettingLbl,Settings,Paramètres,Einstellungen,Configuración,Configurações,Настройки,Impostazioni,Cài đặt,설정,設定,设置,การตั้งค่า,Ayarlar,Pengaturan
+ClaimPreviousGiftNoti,Claim Previous Gift,Réclamer le cadeau précédent,Vorheriges Geschenk einfordern,Reclamar el regalo anterior,Resgatar presente anterior,Забрать предыдущий подарок,Richiedi il regalo precedente,Nhận quà trước đó,이전 선물 받기,前回のギフトを受け取る,领取上一个礼物,รับของขวัญก่อนหน้านี้,Önceki hediyeyi talep et,Klaim hadiah sebelumnya
+M_De,Normal,Normal,Normal,Normal,Normal,Обычный,Normale,Bình thường,일반,ノーマル,普通,ปกติ,Normal,Normal
+M_Kho,Hard,Difficile,Schwer,Difícil,Difícil,Сложно,Difficile,Khó,어려움,難しい,困难,ยาก,Zor,Sulit
+M_SieuKho,Very Hard,Très difficile,Sehr schwer,Muy difícil,Muito difícil,Очень сложно,Molto difficile,Rất khó,매우 어려움,とても難しい,非常困难,ยากมาก,Çok zor,Sangat sulit
+ResTimeValueHour,{0:#0.#}h,,,,,,,,,,,,,
+ResTimeValueMinute,{0:#0.#}m,,,,,,,,,,,,,
+ResTimeValueSecond,{0:#0.#}s,,,,,,,,,,,,,
+MinuteSecondLabel,{0:#0.#}:{1:#0.#},,,,,,,,,,,,,
+HourMinuteSecondLabel,{0:#0.#}:{1:#0.#}:{2:#0.#},,,,,,,,,,,,,
+Level,Level {0},Niveau {0},Stufe {0},Nivel {0},Nível {0},Уровень {0},Livello {0},Cấp độ {0},레벨 {0},レベル {0},级别 {0},ระดับ {0},Seviye {0},Level {0}
+LevelLbl,Level,Niveau,Stufe,Nivel,Nível,Уровень,Livello,Cấp độ,레벨,レベル,级别,ระดับ,Seviye,Level
+PlayersLbl,Players,Joueurs,Spieler,Jugadores,Jogadores,Игроки,Giocatori,Người chơi,플레이어,プレイヤー,玩家,ผู้เล่น,Oyuncular,Pemain
+TreasureClimbLbl,Jackpot Streak,Série de Jackpot,Jackpot-Serie,Racha de Jackpot,Sequência de Jackpot,Серия Джекпотов,Serie di Jackpot,Chuỗi Jackpot,잭팟 연속,ジャックポット連勝,连续大奖,สตรีคแจ็กพอต,Jackpot Serisi,Rentetan Jackpot
+TreasureClimbDes,Beat 7 levels in  streak to complete the challenge!,Gagnez 7 niveaux d'affilée pour relever le défi !,"Besiege 7 Level in Folge, um die Herausforderung abzuschließen!",Supera 7 niveles seguidos para completar el desafío!,Vença 7 níveis seguidos para completar o desafio!,"Пройдите 7 уровней подряд, чтобы завершить испытание!",Supera 7 livelli di fila per completare la sfida!,Chiến thắng 7 cấp độ liên tiếp để hoàn thành thử thách!,도전을 완료하려면 7개의 레벨을 연속으로 클리어하세요!,7つのレベルを連続でクリアしてチャレンジを達成しよう！,连续通关 7 个关卡以完成挑战！,เอาชนะ 7 ระดับติดต่อกันเพื่อพิชิตความท้าทาย!,Meydan okumayı tamamlamak için 7 seviyeyi art arda geç!,Kalahkan 7 level berturut-turut untuk menyelesaikan tantangan!
+DayHourTimeSpan,{0}d {1:00.#}h,,,,,,,,,,,,,
+HourMinuteTimeSpan,{0:00}h {1:00.#}m,,,,,,,,,,,,,
+MinuteSecondsTimeSpan,{0:00}m {1:00}s,,,,,,,,,,,,,
+SaveLbl,Save,Enregistrer,Speichern,Guardar,Salvar,Сохранить,Salva,Lưu,저장,保存,保存,บันทึก,Kaydet,Simpan
+ClaimLbl,Claim,Réclamer,Einfordern,Reclamar,Resgatar,Получить,Richiedi,Nhận,받기,受け取る,领取,รับสิทธิ์,Talep et,Klaim
+TapToContinueLbl,Tap To Continue,Appuyez pour continuer,"Tippen, um fortzufahren",Toca para continuar,Toque para continuar,"Нажмите, чтобы продолжить",Tocca per continuare,Chạm để tiếp tục,계속하려면 탭하세요,タップして続行,轻触以继续,แตะเพื่อดำเนินการต่อ,Devam etmek için dokun,Ketuk untuk melanjutkan
+,,,,,,,,,,,,,,
+S1_1,Lights Out Race,Course Extinction des Lumières,Lichter-Aus-Rennen,Carrera Luces Apagadas,Corrida Luzes Apagadas,Гонка в Темноте,Corsa Luci Spente,Cuộc Đua Tắt Đèn,라이트 아웃 레이스,ライトアウトレース,熄灯竞赛,การแข่งขันไฟดับ,Işıklar Söndü Yarışı,Balapan Lampu Padam
+S1_2,The Sugar Trial,Le Procès du Sucre,Der Zuckerprozess,El Juicio del Azúcar,O Julgamento do Açúcar,Сахарное Испытание,Il Processo dello Zucchero,Phiên Tòa Đường,설탕 재판,砂糖裁判,糖审判,การทดลองน้ำตาล,Şeker Davası,Persidangan Gula
+S1_3,Rope of Fate,Corde du Destin,Seil des Schicksals,Cuerda del Destino,Corda do Destino,Верёвка Судьбы,Corda del Destino,Sợi Dây Định Mệnh,운명의 밧줄,運命のロープ,命运之绳,เชือกแห่งโชคชะตา,Kaderin İpi,Tali Takdir
+S1_4,Shattered Path,Chemin Brisé,Zerschlagener Pfad,Camino Quebrado,Caminho Estilhaçado,Разбитый Путь,Sentiero Frantumato,Con Đường Tan Vỡ,부서진 길,砕けた道,破碎之路,เส้นทางที่แตกสลาย,Paramparça Yol,Jalur Hancur
+S1_5,Last Man Standing,Dernier Homme Debout,Letzter Mann Stehend,El Último en Pie,O Último de Pé,Последний Выживший,Ultimo Uomo in Piedi,Người Cuối Cùng Đứng Vững,최후의 생존자,最後の生存者,最后幸存者,ผู้รอดชีวิตคนสุดท้าย,Ayakta Kalan Son Kişi,Orang Terakhir Bertahan
+S2_1,Dragon’s Awakening,L'Éveil du Dragon,Das Erwachen des Drachens,El Despertar del Dragón,O Despertar do Dragão,Пробуждение Дракона,Il Risveglio del Drago,Sự Thức Tỉnh của Rồng,용의 각성,ドラゴンの目覚め,龙之觉醒,การตื่นของมังกร,Ejderhanın Uyanışı,Kebangkitan Naga
+S2_2,The Bloody Feast,Le Festin Sanglant,Das Blutige Festmahl,El Banquete Sangriento,O Banquete Sangrento,Кровавый Пир,Il Banchetto Insanguinato,Bữa Tiệc Đẫm Máu,피의 연회,血塗られた宴,血腥盛宴,งานเลี้ยงเลือด,Kanlı Ziyafet,Pesta Berdarah
+S2_3,The Crimson Duel,Le Duel Cramoisi,Das Karmesinrote Duell,El Duelo Carmesí,O Duelo Carmesim,Багровая Дуэль,Il Duello Cremisi,Trận Đấu Đỏ Thẫm,진홍색 결투,深紅の決闘,绯红决斗,การดวลสีแดงเข้ม,Kızıl Düello,Duel Merah Tua
+S2_4,A Union at Sea,Une Union en Mer,Eine Vereinigung auf See,Una Unión en el Mar,Uma União no Mar,Союз на Море,Unione in Mare,Một Liên Minh Trên Biển,바다에서의 연합,海上の同盟,海上联盟,พันธมิตรกลางทะเล,Denizde Birlik,Persatuan di Laut
+S2_5,End of an Era,Fin d'une Ère,Ende einer Ära,Fin de una Era,Fim de uma Era,Конец Эпохи,Fine di un'Era,Kết Thúc Một Kỷ Nguyên,시대의 끝,時代の終焉,时代的终结,จุดจบของยุคสมัย,Bir Dönemin Sonu,Akhir dari Sebuah Era
+,,,,,,,,,,,,,,
+ReplayLb,REPLAY,REJOUER,WIEDERHOLEN,REJUGAR,REJOGAR,ПОВТОРИТЬ,RIPRODURRE,CHƠI LẠI,다시하기,リプレイ,重播,เล่นซ้ำ,TEKRAR OYNAT,ULANGI
+CompleteLb,Complete!,Terminé !,Vollständig!,¡Completo!,Completo!,Завершено!,Completo!,Hoàn Thành!,완료!,完了！,完成！,เสร็จสิ้น!,Tamamlandı!,Selesai!
+PlayLb,PLAY,JOUER,SPIELEN,JUGAR,JOGAR,ИГРАТЬ,GIOCARE,CHƠI,플레이,プレイ,游玩,เล่น,OYNA,MAIN
+PlayHomeLb,PLAY!,JOUER !,SPIELEN!,¡JUGAR!,JOGAR!,ИГРАТЬ!,GIOCARE!,CHƠI!,플레이!,プレイ！,游玩！,เล่น!,OYNA!,MAIN!
+StoryBtn,STORIES,HISTOIRES,GESCHICHTEN,HISTORIAS,HISTÓRIAS,ИСТОРИИ,STORIE,CÂU CHUYỆN,이야기들,物語,故事,เรื่องราว,HİKAYELER,CERITA
+ShopBtn,SHOP,BOUTIQUE,SHOP,TIENDA,LOJA,МАГАЗИН,NEGOZIO,CỬA HÀNG,상점,ショップ,商店,ร้านค้า,MAĞAZA,TOKO
+ExtraLifeBtn,"Survivor’s
+Path",Chemin du Survivant,Weg des Überlebenden,Camino del Superviviente,Caminho do Sobrevivente,Путь Выжившего,Sentiero del Sopravvissuto,Con Đường Sống Sót,생존자의 길,生存者の道,幸存者之路,เส้นทางของผู้รอดชีวิต,Hayatta Kalanın Yolu,Jalan Penyintas
+DailyGiftBtn,Daily Gift,Cadeau Quotidien,Tägliches Geschenk,Regalo Diario,Presente Diário,Ежедневный Подарок,Regalo Giornaliero,Quà Tặng Hằng Ngày,일일 선물,毎日プレゼント,每日礼物,ของขวัญรายวัน,Günlük Hediye,Hadiah Harian
+TreasureClimbBtn,"Jackpot
+Streak",Série de Jackpot,Jackpot-Serie,Racha de Jackpot,Sequência de Jackpot,Серия Джекпотов,Serie di Jackpot,Chuỗi Jackpot,잭팟 연속,ジャックポット連勝,连续中奖,สตรีคแจ็คพอต,Jackpot Serisi,Rangkaian Jackpot
+ContinueLb,Continue,Continuer,Fortsetzen,Continuar,Continuar,Продолжить,Continua,Tiếp Tục,계속하기,続ける,继续,ดำเนินการต่อ,Devam Et,Lanjutkan
+x3ValueLb,x3 Value,Valeur x3,x3 Wert,Valor x3,Valor x3,Значение x3,Valore x3,Giá trị x3,x3 가치,x3 値,x3 价值,มูลค่า x3,x3 Değer,Nilai x3
+OutOfLiveLb,Out Of Lives,Plus de vies,Keine Leben mehr,Sin vidas,Sem vidas,Жизни закончились,Senza vite,Hết mạng,생명 없음,ライフがない,生命耗尽,หมดชีวิต,Canlar Tükendi,Kehabisan nyawa
+OutOfLiveDes,Refill lives and play on!,Rechargez vos vies et continuez à jouer !,Leben auffüllen und weiterspielen!,Recarga vidas y sigue jugando!,Reabasteça vidas e continue jogando!,Пополните жизни и продолжайте играть!,Ricarica le vite e continua a giocare!,Nạp lại mạng và tiếp tục chơi!,생명을 채우고 계속 플레이하세요!,ライフを補充して続けよう！,补充生命并继续游戏！,เติมชีวิตและเล่นต่อ!,Canlarını doldur ve oynamaya devam et!,Isi ulang nyawa dan lanjutkan bermain!
+PlayOnLb,Play On,Continuez à jouer,Weiterspielen,Sigue jugando,Continue jogando,Продолжить игру,Continua a giocare,Tiếp tục chơi,계속 플레이,プレイを続ける,继续游戏,เล่นต่อ,Oynamaya devam et,Lanjutkan bermain
+LetMeFailLb,Let me fail!,Laisse-moi échouer !,Lass mich scheitern!,¡Déjame fallar!,Deixe-me falhar!,Дай мне проиграть!,Lasciami fallire!,Hãy để tôi thất bại!,나를 실패하게 놔둬!,失敗させてくれ！,让我失败吧！,ปล่อยให้ฉันล้มเหลว!,Bırak kaybedeyim!,Biarkan aku gagal!
+PopupQuitLevel_LoseEnergy,You will lose Energy!,Vous allez perdre une vie supplémentaire !,Du wirst ein Extra-Leben verlieren!,¡Perderás una vida extra!,Você perderá uma vida extra!,Вы потеряете дополнительную жизнь!,Perderai una vita extra!,Bạn sẽ mất mạng thêm!,추가 생명을 잃게 됩니다!,エクストラライフを失います！,你将失去额外生命！,คุณจะเสียชีวิตพิเศษ!,Ekstra canını kaybedeceksin!,Kamu akan kehilangan nyawa tambahan!
+PopupQuitLevel_LoseExtraLife,You will lose Extra Life!,,,,,,,,,,,,,
+PopupQuitLevel_LoseJackpotStreak,"You will lose your
+Jackpot streak!",,,,,,,,,,,,,
+StayLb,Stay,Rester,Bleiben,Quedarse,Ficar,Остаться,Restare,Ở lại,머물다,とどまる,留下,อยู่ต่อ,Kal,Tetap
+QuitLb,Quit,Quitter,Beenden,Salir,Sair,Выйти,Uscire,Thoát,종료,終了,退出,ออกจากเกม,Çıkış,Keluar
+HomeLb,Home,Accueil,Startseite,Inicio,Início,Главная,Home,Trang chủ,홈,ホーム,首页,หน้าแรก,Ana Sayfa,Beranda
+RetryLb,Retry,Réessayer,Erneut versuchen,Reintentar,Tentar novamente,Попробовать снова,Riprova,Thử lại,다시 시도,再試行,重试,ลองใหม่,Tekrar dene,Coba lagi
+ReadyToPlayLb,Ready to play!,Prêt à jouer !,Bereit zu spielen!,¡Listo para jugar!,Pronto para jogar!,Готов играть!,Pronto a giocare!,Sẵn sàng chơi!,플레이할 준비 완료!,プレイの準備完了！,准备好玩了！,พร้อมเล่นแล้ว!,Oynamaya hazır!,Siap bermain!
+ExtraLifeTitle,SURVIVOR'S PATH,CHEMIN DU SURVIVANT,WEG DES ÜBERLEBENDEN,CAMINO DEL SUPERVIVIENTE,CAMINHO DO SOBREVIVENTE,ПУТЬ ВЫЖИВШЕГО,SENTIERO DEL SOPRAVVISSUTO,CON ĐƯỜNG SỐNG SÓT,생존자의 길,生存者の道,幸存者之路,เส้นทางของผู้รอดชีวิต,HAYATTA KALANIN YOLU,JALAN PENYINTAS
+ExtraLifeDes,"Pass 10 levels to activate
+Extra life!",Passez 10 niveaux pour activer une vie supplémentaire !,"Schaffe 10 Level, um ein Extra-Leben zu aktivieren!",¡Supera 10 niveles para activar una vida extra!,Passe 10 níveis para ativar uma vida extra!,"Пройдите 10 уровней, чтобы активировать дополнительную жизнь!",Supera 10 livelli per attivare una vita extra!,Vượt qua 10 cấp độ để kích hoạt mạng thêm!,추가 생명을 활성화하려면 10단계를 통과하세요!,10レベルクリアでエクストラライフが有効に！,通过10个关卡激活额外生命！,ผ่าน 10 ด่านเพื่อเปิดใช้ชีวิตพิเศษ!,Ekstra canı etkinleştirmek için 10 seviyeyi geç!,Lewati 10 level untuk mengaktifkan nyawa tambahan!
+JoinLb,Join,Rejoindre,Beitreten,Unirse,Entrar,Присоединиться,Unirsi,Tham gia,참여하기,参加する,加入,เข้าร่วม,Katıl,Bergabung
+ClaimLb,Claim,Réclamer,Einfordern,Reclamar,Resgatar,Получить,Richiedere,Nhận,수령하기,受け取る,领取,รับสิทธิ์,Talep et,Klaim
+DailyGiftDes,"Come in every day for 
+great rewards!",Revenez chaque jour pour de super récompenses !,Komm jeden Tag vorbei für tolle Belohnungen!,¡Entra todos los días para recibir grandes recompensas!,Venha todos os dias para ganhar ótimas recompensas!,Заходите каждый день за отличными наградами!,Accedi ogni giorno per fantastiche ricompense!,Đăng nhập mỗi ngày để nhận phần thưởng hấp dẫn!,매일 접속하여 멋진 보상을 받아가세요!,毎日ログインして素晴らしい報酬をゲット！,每天登录领取丰厚奖励！,เข้ามาทุกวันเพื่อรับรางวัลสุดพิเศษ!,Harika ödüller için her gün giriş yap!,Masuk setiap hari untuk hadiah menarik!
+FreeLb,Free,Gratuit,Kostenlos,Gratis,Grátis,Бесплатно,Gratuito,Miễn phí,무료,無料,免费,ฟรี,Ücretsiz,Gratis
+CollectedLb,Collected,Collecté,Gesammelt,Recogido,Coletado,Собрано,Raccolto,Đã thu thập,수집됨,収集済み,已收集,เก็บรวบรวมแล้ว,Toplandı,Terkumpul
+ExtraLifeInfo_1,Win 10 levels,Gagnez 10 niveaux,Gewinne 10 Level,Gana 10 niveles,Vença 10 níveis,Выиграйте 10 уровней,Vinci 10 livelli,Thắng 10 cấp độ,10단계를 승리하세요,10レベル勝利しよう,赢得10个关卡,ชนะ 10 ด่าน,10 seviyeyi kazan,Menangkan 10 level
+ExtraLifeInfo_2,"Active extra
+life!",Vie supplémentaire active !,Extra-Leben aktiv!,¡Vida extra activa!,Vida extra ativa!,Дополнительная жизнь активирована!,Vita extra attiva!,Mạng thêm đang hoạt động!,추가 생명 활성화!,エクストラライフが有効！,额外生命已激活！,ชีวิตพิเศษใช้งานอยู่!,Ekstra can aktif!,Nyawa tambahan aktif!
+ExtraLifeInfo_3,"Play with one
+extralife",Jouez avec une vie supplémentaire,Spiele mit einem extra Leben,Juega con una vida extra,Jogue com uma vida extra,Играть с одной дополнительной жизнью,Gioca con una vita extra,Chơi với một mạng thêm,추가 생명 하나로 플레이,エクストラライフ1つでプレイ,用一条额外生命进行游戏,เล่นด้วยชีวิตพิเศษหนึ่งครั้ง,Bir ekstra can ile oyna,Main dengan satu nyawa tambahan
+JackpotStreakInfo_1,Start with 100 players,Commencez avec 100 joueurs,Starte mit 100 Spielern,Comienza con 100 jugadores,Comece com 100 jogadores,Начните со 100 игроков,Inizia con 100 giocatori,Bắt đầu với 100 người chơi,100명의 플레이어로 시작,100人のプレイヤーで開始,从100名玩家开始,เริ่มต้นด้วยผู้เล่น 100 คน,100 oyuncu ile başla,Mulai dengan 100 pemain
+JackpotStreakInfo_2,"Beat 7 levels on
+your first try",Terminez 7 niveaux du premier coup,Schaffe 7 Level beim ersten Versuch,Supera 7 niveles en tu primer intento,Vença 7 níveis na sua primeira tentativa,Пройдите 7 уровней с первой попытки,Completa 7 livelli al primo tentativo,Vượt qua 7 cấp độ ngay lần thử đầu tiên,첫 시도에서 7단계를 클리어하세요,最初の挑戦で7レベルクリア,在第一次尝试中通过7个关卡,ผ่าน 7 ด่านในความพยายามครั้งแรก,İlk denemende 7 seviyeyi geç,Kalahkan 7 level dalam percobaan pertama
+JackpotStreakInfo_3,"win your share of
+2000 golds",Gagnez votre part de 2000 pièces d'or,Gewinne deinen Anteil von 2000 Goldmünzen,Gana tu parte de 2000 monedas de oro,Ganhe sua parte de 2000 moedas de ouro,Выиграйте свою долю из 2000 золотых монет,Vinci la tua parte di 2000 monete d'oro,Giành phần của bạn từ 2000 vàng,2000골드 중 당신의 몫을 획득하세요,2000ゴールドの分け前を獲得しよう,赢取你的一部分2000金币,ชนะส่วนแบ่งของคุณจาก 2000 เหรียญทอง,2000 altının payını kazan,Menangkan bagianmu dari 2000 emas
+,,,,,,,,,,,,,,
+Offer_NoAdsBundle_name,No Ads Bundle,Pack sans publicités,Werbefreies Paket,Paquete sin anuncios,Pacote sem anúncios,Пакет без рекламы,Pacchetto senza pubblicità,Gói không quảng cáo,광고 없는 번들,広告なしバンドル,无广告礼包,ชุดไม่มีโฆษณา,Reklamsız Paket,Paket Tanpa Iklan
+Offer_WelcomePack_name,Welcome Offer,Offre de bienvenue,Willkommensangebot,Oferta de bienvenida,Oferta de boas-vindas,Приветственное предложение,Offerta di benvenuto,Ưu đãi chào mừng,환영 혜택,ウェルカムオファー,欢迎优惠,ข้อเสนอพิเศษต้อนรับ,Hoş Geldin Teklifi,Penawaran Selamat Datang
+Offer_SquidPack_name,Squid Offer,Offre Calamar,Tintenfisch-Angebot,Oferta Calamar,Oferta Lula,Предложение Кальмар,Offerta Calamaro,Ưu đãi Mực,오징어 혜택,イカオファー,鱿鱼优惠,ข้อเสนอกล้วยไม้ทะเล,Kalamar Teklifi,Penawaran Cumi
+Offer_DragonPack_name,Dragon Offer,Offre Dragon,Drachen-Angebot,Oferta Dragón,Oferta Dragão,Предложение Дракона,Offerta Drago,Ưu đãi Rồng,드래곤 혜택,ドラゴンオファー,龙优惠,ข้อเสนอของมังกร,Ejderha Teklifi,Penawaran Naga
+Offer_NewYearPack_name,New Year Offer,Offre du Nouvel An,Neujahrsangebot,Oferta de Año Nuevo,Oferta de Ano Novo,Новогоднее предложение,Offerta di Capodanno,Ưu đãi Năm Mới,새해 혜택,新年オファー,新年优惠,ข้อเสนอปีใหม่,Yeni Yıl Teklifi,Penawaran Tahun Baru
+Offer_HalloweenPack_name,Halloween Offer,Offre d'Halloween,Halloween-Angebot,Oferta de Halloween,Oferta de Halloween,Хэллоуинское предложение,Offerta di Halloween,Ưu đãi Halloween,할로윈 혜택,ハロウィンオファー,万圣节优惠,ข้อเสนอฮาโลวีน,Cadılar Bayramı Teklifi,Penawaran Halloween
+Offer_ChristmasPack_name,Christmas Offer,Offre de Noël,Weihnachtsangebot,Oferta de Navidad,Oferta de Natal,Рождественское предложение,Offerta di Natale,Ưu đãi Giáng Sinh,크리스마스 혜택,クリスマスオファー,圣诞优惠,ข้อเสนอคริสต์มาส,Noel Teklifi,Penawaran Natal
+Offer_ValentinePack_name,Valentine Offer,Offre de la Saint-Valentin,Valentinsangebot,Oferta de San Valentín,Oferta de Dia dos Namorados,Валентинское предложение,Offerta di San Valentino,Ưu đãi Valentine,발렌타인 혜택,バレンタインオファー,情人节优惠,ข้อเสนอวาเลนไทน์,Sevgililer Günü Teklifi,Penawaran Valentine
+Offer_InspectorPack_name,Beginner Bundle,Pack Débutant,Anfängerpaket,Paquete para principiantes,Pacote para Iniciantes,Пакет для новичков,Pacchetto per principianti,Gói Người Mới,초보자 번들,ビギナーバンドル,初学者礼包,ชุดสำหรับมือใหม่,Başlangıç Paketi,Paket Pemula
+Offer_DetectivePack_name,Master Bundle,Pack Maître,Meisterpaket,Paquete Maestro,Pacote Mestre,Мастер-пакет,Pacchetto Maestro,Gói Bậc Thầy,마스터 번들,マスターバンドル,大师礼包,ชุดปรมาจารย์,Usta Paketi,Paket Master
+Offer_AgentPack_name,Mega Bundle,Pack Méga,Mega-Paket,Paquete Mega,Pacote Mega,Мега-пакет,Pacchetto Mega,Gói Mega,메가 번들,メガバンドル,超值礼包,ชุดเมก้า,Mega Paketi,Paket Mega
+Offer_MasterPack_name,Ultra Bundle,Pack Ultra,Ultra-Paket,Paquete Ultra,Pacote Ultra,Ультра-пакет,Pacchetto Ultra,Gói Ultra,울트라 번들,ウルトラバンドル,终极礼包,ชุดอัลตร้า,Ultra Paketi,Paket Ultra
+Offer_GiantPack_name,Legendary Bundle,Pack Légendaire,Legendäres Paket,Paquete Legendario,Pacote Lendário,Легендарный пакет,Pacchetto Leggendario,Gói Huyền Thoại,전설 번들,伝説のバンドル,传奇礼包,ชุดตำนาน,Efsanevi Paket,Paket Legendaris
+,,,,,,,,,,,,,,
+ProfileLbl,Profile,Profil,Profil,Perfil,Perfil,Профиль,Profilo,Hồ sơ,프로필,プロフィール,个人资料,โปรไฟล์,Profil,Profil
+ComingSoonLb,Coming Soon,Bientôt disponible,Demnächst verfügbar,Próximamente,Em breve,Скоро будет,Prossimamente,Sắp ra mắt,곧 출시,近日公開,即将推出,เร็วๆ นี้,Yakında Geliyor,Segera Hadir
+LoseTreasureClimbDes,You've failed the challenge.\nTry Again!,Vous avez échoué au défi.\nRéessayez !,Du hast die Herausforderung nicht bestanden.\nVersuche es erneut!,Has fallado el desafío.\n¡Inténtalo de nuevo!,Você falhou no desafio.\nTente novamente!,Вы не справились с вызовом.\nПопробуйте снова!,Hai fallito la sfida.\nRiprova!,Bạn đã thất bại thử thách.\nThử lại!,도전에 실패했습니다.\n다시 시도하세요!,挑戦に失敗しました。\nもう一度試してください！,你未能完成挑战。\n请再试一次！,คุณล้มเหลวในความท้าทาย\nลองอีกครั้ง!,Meydan okumayı başaramadın.\nTekrar dene!,Kamu gagal dalam tantangan.\nCoba lagi!
+OutOfEnergy,Out Of Energy,Plus d'énergie,Keine Energie mehr,Sin energía,Sem energia,Нет энергии,Energia esaurita,Hết năng lượng,에너지가 부족합니다,エネルギー切れ,能量耗尽,พลังงานหมด,Enerji tükendi,Kehabisan energi
+NumberSuffixK,{0:F1}k,,,,,,,,,,,,,
+NumberSuffixM,{0:F2}m,,,,,,,,,,,,,
+FunctionLevelRequiredLb,Level {0},Niveau {0},Stufe {0},Nivel {0},Nível {0},Уровень {0},Livello {0},Cấp độ {0},레벨 {0},レベル {0},等级 {0},ระดับ {0},Seviye {0},Level {0}
+MoreEnergyLb,More Energy!,Plus d'énergie !,Mehr Energie!,¡Más energía!,Mais energia!,Больше энергии!,Più energia!,Thêm năng lượng!,더 많은 에너지!,もっとエネルギーを！,更多能量！,พลังงานเพิ่มเติม!,Daha fazla enerji!,Lebih banyak energi!
+RefillLb,Refill,Recharger,Nachfüllen,Recargar,Recarregar,Пополнить,Ricaricare,Nạp lại,충전,補充,补充,เติมใหม่,Yeniden doldur,Isi ulang
+GetLb,Get,Obtenir,Erhalten,Obtener,Obter,Получить,Ottenere,Nhận,받기,獲得,获取,รับ,Al,Dapatkan
+NoThanksLb,"No, Thanks!","Non, merci !","Nein, danke!","No, gracias!","Não, obrigado! / Não, obrigada! (depends on gender)","Нет, спасибо!","No, grazie!","Không, cảm ơn!","아니요, 감사합니다!",いいえ、ありがとう！,不，谢谢！,ไม่ ขอบคุณ!,"Hayır, teşekkürler!","Tidak, terima kasih!"
+GetMoreLb,Get More!,Obtenez plus !,Hol dir mehr!,¡Obtén más!,Obtenha mais!,Получить больше!,Ottieni di più!,Nhận thêm!,더 받기!,もっと獲得！,获取更多！,รับเพิ่ม!,Daha fazla al!,Dapatkan lebih banyak!
+HintMoreDes,"Get Hint to solve any
+seat on the scene.",Obtenez un indice pour résoudre n'importe quel siège sur la scène.,"Erhalte einen Hinweis, um jeden Sitz auf der Szene zu lösen.",Obtén una pista para resolver cualquier asiento en la escena.,Obtenha uma dica para resolver qualquer assento na cena.,"Получите подсказку, чтобы решить любое место на сцене.",Ottieni un suggerimento per risolvere qualsiasi posto sulla scena.,Nhận gợi ý để giải bất kỳ chỗ ngồi nào trong cảnh.,장면에서 어떤 좌석이든 해결할 힌트를 받으세요.,シーン内のどの席でも解決できるヒントを取得しましょう。,获取提示以解决场景中的任何座位。,รับคำใบ้เพื่อแก้ที่นั่งใดก็ได้ในฉาก.,Sahnedeki herhangi bir koltuğu çözmek için ipucu al.,Dapatkan petunjuk untuk menyelesaikan kursi mana saja di adegan.
+BuyLb,Buy,Acheter,Kaufen,Comprar,Comprar,Купить,Acquistare,Mua,구매,購入,购买,ซื้อ,Satın al,Beli
+EraserMoreDes,"Get Eraser to solve any
+clue on the list.",Obtenez une gomme pour résoudre n'importe quel indice de la liste.,"Erhalte einen Radiergummi, um jeden Hinweis auf der Liste zu lösen.",Obtén un borrador para resolver cualquier pista de la lista.,Obtenha uma borracha para resolver qualquer pista na lista.,"Получите ластик, чтобы решить любую подсказку в списке.",Ottieni una gomma per risolvere qualsiasi indizio nella lista.,Nhận cục tẩy để giải bất kỳ manh mối nào trong danh sách.,목록에서 어떤 단서든 해결할 지우개를 받으세요.,リスト内のどの手がかりでも解決できる消しゴムを取得しましょう。,获取橡皮擦以解决列表中的任何线索。,รับยางลบเพื่อแก้เบาะแสใดก็ได้ในรายการ.,Listedeki herhangi bir ipucunu çözmek için silgi al.,Dapatkan penghapus untuk menyelesaikan petunjuk mana saja di daftar.
+UnlockMessage,Unlock at level {0},Débloquez au niveau {0},Schalte auf Stufe {0} frei,Desbloquea en el nivel {0},Desbloqueie no nível {0},Разблокировать на уровне {0},Sblocca al livello {0},Mở khóa tại cấp độ {0},레벨 {0}에서 잠금 해제,レベル{0}でアンロック,在第 {0} 级解锁,ปลดล็อกที่ระดับ {0},Seviye {0}’da kilidi aç,Buka kunci di level {0}
+TutorialContent_2,Tap on a name shows you that person.,Appuyez sur un nom pour voir cette personne.,"Tippe auf einen Namen, um diese Person zu sehen.",Toca un nombre para ver a esa persona.,Toque em um nome para ver essa pessoa.,"Нажмите на имя, чтобы увидеть этого человека.",Tocca un nome per vedere quella persona.,Nhấn vào tên để xem người đó.,이름을 누르면 그 사람을 볼 수 있습니다.,名前をタップすると、その人が表示されます。,点击姓名即可查看该人。,แตะที่ชื่อเพื่อดูบุคคลนั้น,Bir isme dokunarak o kişiyi görebilirsiniz.,Ketuk nama untuk melihat orang tersebut.
+,,,,,,,,,,,,,,
+Hint_UnlockDes,"Places the correct character
+to the selected seat.",,,,,,,,,,,,,
+UnlockBooterLb,Booter Unlocked,,,,,,,,,,,,,
+Eraser_UnlockDes,"Eraser selected question and
+place related characters.",,,,,,,,,,,,,
+StoryModeLb,Story mode,,,,,,,,,,,,,
+StoryModeDes,"Try new story mode,
+explore amazing series!",,,,,,,,,,,,,
+CongratsLb,Congrats!,,,,,,,,,,,,,
+SetAsProfileLb,Set as Profile,,,,,,,,,,,,,

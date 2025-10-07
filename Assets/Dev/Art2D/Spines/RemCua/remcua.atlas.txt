@@ -1,0 +1,5 @@
+remcua.png
+size:1096,2004
+filter:Linear,Linear
+remcua
+bounds:2,2,1092,2000

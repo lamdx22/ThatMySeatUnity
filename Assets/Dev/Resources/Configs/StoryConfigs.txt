@@ -1,0 +1,62 @@
+{
+	"S1": {
+		"StoryName": "S1",
+		"ComingSoon": 0,
+		"LevelUnlock": 1,
+		"CheckList": ["S1_1", "S1_2", "S1_3", "S1_4", "S1_5"],
+		"Rewards": {
+			"AVA_Cha": 1,
+			"FR_squid_2": 1
+		}
+	},
+	"S2": {
+		"StoryName": "S2",
+		"ComingSoon": 0,
+		"LevelUnlock": 2,
+		"CheckList": ["S2_1", "S2_2", "S2_3", "S2_4", "S2_5"],
+		"Rewards": {
+			"AVA_Jaimes": 1,
+			"FR_got_2": 1
+		}
+	},
+	"S3": {
+		"StoryName": "S3",
+		"ComingSoon": 1,
+		"LevelUnlock": 2,
+		"CheckList": ["S2_1", "S2_2", "S2_3", "S2_4", "S2_5"],
+		"Rewards": {
+			"AVA_Blagon": 1,
+			"FR_got_2": 1
+		}
+	},
+	"S4": {
+		"StoryName": "S4",
+		"ComingSoon": 1,
+		"LevelUnlock": 2,
+		"CheckList": ["S2_1", "S2_2", "S2_3", "S2_4", "S2_5"],
+		"Rewards": {
+			"AVA_Blagon": 1,
+			"FR_got_2": 1
+		}
+	},
+	"S5": {
+		"StoryName": "S5",
+		"ComingSoon": 1,
+		"LevelUnlock": 2,
+		"CheckList": ["S2_1", "S2_2", "S2_3", "S2_4", "S2_5"],
+		"Rewards": {
+			"AVA_Blagon": 1,
+			"FR_got_2": 1
+		}
+	},
+	"S6": {
+		"StoryName": "S6",
+		"ComingSoon": 1,
+		"LevelUnlock": 2,
+		"CheckList": ["S2_1", "S2_2", "S2_3", "S2_4", "S2_5"],
+		"Rewards": {
+			"AVA_Blagon": 1,
+			"FR_got_2": 1
+		}
+	}
+}

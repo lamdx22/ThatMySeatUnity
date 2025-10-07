@@ -1,0 +1,109 @@
+{
+  "Norm": [
+    "Larry",
+    "Adam",
+    "Clint",
+	
+	"Heather",
+    "James",
+    "Joe",
+	
+	"Abigail",
+    "Alan",
+    "Andrew",
+	
+	"Aaron",
+	"Abraham",
+    "Albert",
+	
+	"Alice",
+	"Amy",	
+	"Ann",
+	
+	"Benjamin",
+	"Betty",
+    "Brittany",
+	
+	"Bryan",
+	"Elsa",
+    "George",
+	
+	"Janice",
+	"Jeffrey",
+    "Jerry",
+	
+	"Jesse",
+	"Kayla",
+    "Mikey",
+	
+	"Sophia",
+	"Tommy",
+    "Zachary"
+	
+  ],
+  "VIP": [
+    "Amber",
+	
+	"Seong",
+    "Cho",
+    "The Leader",
+    "VIP Lion",
+    "VIP Deer",
+	
+	"Cha",
+	"Jaimes",
+	
+    "Dany",
+	"Joen",
+	"Tyreon",
+    "Blagon",
+    "Aria",
+	
+	
+	"Marilyn",
+	"Martin",
+	"Kathryn",
+    "Tiffany",
+    "Morgan",
+    "Charles",
+    "Timothy",
+    "Doris",
+    "Tyler",
+    "Julie",
+    "Jessica",
+	
+	"Greegon",
+	"Yellogon",
+    "Logan",
+    "Andrea",
+    "Virginia",
+    "Walter",
+    "Lori",
+    "Martha"
+	
+  ],
+  "NormFrames": [
+    "FR_blue",
+    "FR_green",
+    "FR_pink",
+    "FR_purple",
+    "FR_red",
+    "FR_yellow"
+  ],
+  "VIPFrames": [
+    "FR_christmas",
+    "FR_car",
+    "FR_halloween",
+    "FR_got_2",
+    "FR_got_1",
+    "FR_marry",
+    "FR_opera",
+    "FR_restaurant",
+    "FR_tet",
+    "FR_movie",
+    "FR_school",
+    "FR_valentine",
+    "FR_squid_1",
+    "FR_squid_2"
+  ]
+}

@@ -1,0 +1,823 @@
+[
+  {
+    "Level": 1,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_41",
+    "AvatarName": "Rudo1 (3)",
+    "AvatarScale": 1,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FFF5C0"
+  },
+  {
+    "Level": 2,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_42",
+    "AvatarName": "L2_bag7 (1)",
+    "AvatarScale": 1.1,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F882BD"
+  },
+  {
+    "Level": 3,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_43",
+    "AvatarName": "L3_Cake6 (2)",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#DBEDFB"
+  },
+  {
+    "Level": 4,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_44",
+    "AvatarName": "L4_Fastfood9 (8)",
+    "AvatarScale": 1.8,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FF8F8F"
+  },
+  {
+    "Level": 5,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_48",
+    "AvatarName": "xXmas11 (1)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#C4B4E3"
+  },
+  
+  {
+    "Level": 6,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_46",
+    "AvatarName": "L6_Bag1 (2)",
+    "AvatarScale": 1.1,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#A8D2D1"
+  },
+  {
+    "Level": 7,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_47",
+    "AvatarName": "L7_Ice3 (5)",
+    "AvatarScale": 1.4,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+  {
+    "Level": 8,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_45",
+    "AvatarName": "L5_Perfu5 (5)",
+    "AvatarScale": 1.4,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FDD2C1"
+  },
+  {
+    "Level": 9,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_49",
+    "AvatarName": "L9_Bingsu4 (5)",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#D6F1E2"
+  },
+  {
+    "Level": 10,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_50",
+    "AvatarName": "L10_Kitchen3 (5)",
+    "AvatarScale": 1.4,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#8ED0B5"
+  },
+  {
+    "Level": 11,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_1",
+    "AvatarName": "Bimbim4 (7)",
+    "AvatarScale": 2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FFF5C0"
+  },
+  {
+    "Level": 12,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_51",
+    "AvatarName": "L51_Tea _Nắp vuông 2 (11)",
+    "AvatarScale": 0.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8C8C8"
+  },
+  {
+    "Level": 13,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_52",
+    "AvatarName": "Cat12",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F882BD"
+  },
+  {
+    "Level": 14,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_53",
+    "AvatarName": "L53_Ball(3)",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#DBEDFB"
+  },
+  {
+    "Level": 15,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_2",
+    "AvatarName": "Fashion12 (7)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#A8D2D1"
+  },
+  {
+    "Level": 16,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_54",
+    "AvatarName": "Travel1",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FF8F8F"
+  },
+  {
+    "Level": 17,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_55",
+    "AvatarName": "L55_Hoa 5 (2)",
+    "AvatarScale": 1.4,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FDD2C1"
+  },
+  {
+    "Level": 18,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_56",
+    "AvatarName": "JaFood7",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#A8D2D1"
+  },
+  {
+    "Level": 19,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_8",
+    "AvatarName": "L8_Cinna1 (11)",
+    "AvatarScale": 1.3,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#A9E4DE"
+  },
+  {
+    "Level": 20,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_57",
+    "AvatarName": "L57_Mu 1 (1)",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+  {
+    "Level": 21,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_58",
+    "AvatarName": "CatToy10",
+    "AvatarScale": 1.3,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EBF6FC"
+  },
+  {
+    "Level": 22,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_59",
+    "AvatarName": "L59_SeaAnimal (5)",
+    "AvatarScale": 1.8,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#D6F1E2"
+  },
+  
+  
+  {
+    "Level": 23,
+    "PlayTime": 160,
+    "LevelPref": "LevelRoot_15",
+    "AvatarName": "Wfood8 (4)",
+    "AvatarScale": 1.7,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8C8C8"
+  },
+  
+  
+  {
+    "Level": 24,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_4",
+    "AvatarName": "FruitN8",
+    "AvatarScale": 1,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EBF6FC"
+  },
+  {
+    "Level": 25,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_60",
+    "AvatarName": "SeThread1 (6)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FF8F8F"
+  },
+  
+   {
+    "Level": 26,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_3",
+    "AvatarName": "Coffee3 (7)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EDE2FF"
+  },
+  {
+    "Level": 27,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_20",
+    "AvatarName": "Fastfood11 (11)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FFF5C0"
+  },
+ {
+    "Level": 28,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_14",
+    "AvatarName": "Drink5 (4)",
+    "AvatarScale": 1.7,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EBF6FC"
+  },
+   {
+    "Level": 29,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_19",
+    "AvatarName": "Headphone",
+    "AvatarScale": 2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#D6F1E2"
+  },
+  {
+    "Level": 30,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_7",
+    "AvatarName": "Bread1 (12)",
+    "AvatarScale": 2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#C4B4E3"
+  },
+   {
+    "Level": 31,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_66",
+    "AvatarName": "Teddy4",
+    "AvatarScale": 0.8,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+    {
+    "Level": 32,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_70",
+    "AvatarName": "BeachA14",
+    "AvatarScale": 1.8,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#D6F1E2"
+  },
+    {
+    "Level": 33,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_26",
+    "AvatarName": "Kitchen21 (1)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EBF6FC"
+  },
+   {
+    "Level": 34,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_63",
+    "AvatarName": "L63_Tea (15)",
+    "AvatarScale": 1.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FAE1DD"
+  },
+    {
+    "Level": 35,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_21",
+    "AvatarName": "Girl15 (3)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+    {
+    "Level": 36,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_61",
+    "AvatarName": "L61_Shell4 (10)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EBF6FC"
+  },
+  {
+    "Level": 37,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_77",
+    "AvatarName": "NailGel1 (1)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FFF5C0"
+  },
+   {
+    "Level": 38,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_9",
+    "AvatarName": "Bingsu2 (10)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FAE1DD"
+  },
+   {
+    "Level": 39,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_78",
+    "AvatarName": "NFootball18",
+    "AvatarScale": 1.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#DBEDFB"
+  },
+   {
+    "Level": 40,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_12",
+    "AvatarName": "Animal7 (2)",
+    "AvatarScale": 2.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#A8D2D1"
+  },
+   {
+    "Level": 41,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_62",
+    "AvatarName": "L62 (14)",
+    "AvatarScale": 1.7,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+  {
+    "Level": 42,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_69",
+    "AvatarName": "69_Vase Color (19)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F882BD"
+  },
+  {
+    "Level": 43,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_35",
+    "AvatarName": "Cinna1 (6)",
+    "AvatarScale": 1,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FDD2C1"
+  },
+   {
+    "Level": 44,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_68",
+    "AvatarName": "LittleG12 (2)",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EDE2FF"
+  },
+  {
+    "Level": 45,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_25",
+    "AvatarName": "Cream2 (5)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+  {
+    "Level": 46,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_75",
+    "AvatarName": "L75_Children10 (9)",
+    "AvatarScale": 1,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8C8C8"
+  },
+   {
+    "Level": 47,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_67",
+    "AvatarName": "NailReal3 (4)",
+    "AvatarScale": 1.3,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EBF6FC"
+  },
+   {
+    "Level": 48,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_10",
+    "AvatarName": "Kitchen23",
+    "AvatarScale": 1.8,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#E7C36F"
+  },
+  {
+    "Level": 49,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_80",
+    "AvatarName": "SeaA3",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#8ED0B5"
+  },
+  {
+    "Level": 50,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_23",
+    "AvatarName": "Hat1 (10)",
+    "AvatarScale": 2.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EDE2FF"
+  },
+  {
+    "Level": 51,
+    "PlayTime": 120,
+    "LevelPref": "LevelRoot_72",
+    "AvatarName": "72_Vegeta (10)",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#DBEDFB"
+  },
+  {
+    "Level": 52,
+    "PlayTime": 125,
+    "LevelPref": "LevelRoot_73",
+    "AvatarName": "Sport14",
+    "AvatarScale": 2.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FFF5C0"
+  },
+  
+  {
+    "Level": 53,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_22",
+    "AvatarName": "Valen8 (2)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F882BD"
+  },
+   {
+    "Level": 54,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_74",
+    "AvatarName": "74_FlowerPot3 (12)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#DBEDFB"
+  },
+  {
+    "Level": 55,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_39",
+    "AvatarName": "Jewe5 (2)",
+    "AvatarScale": 1.8,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#D6F1E2"
+  },
+   {
+    "Level": 56,
+    "PlayTime": 170,
+    "LevelPref": "LevelRoot_71",
+    "AvatarName": "L71 (6)",
+    "AvatarScale": 1.3,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#DBEDFB"
+  },
+  
+   {
+    "Level": 57,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_64",
+    "AvatarName": "64_Baking tools11 (8)",
+    "AvatarScale": 1.4,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#A8D2D1"
+  },
+  
+  {
+    "Level": 58,
+    "PlayTime": 175,
+    "LevelPref": "LevelRoot_37",
+    "AvatarName": "bag7 (5)",
+    "AvatarScale": 2.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+   {
+    "Level": 59,
+    "PlayTime": 170,
+    "LevelPref": "LevelRoot_76",
+    "AvatarName": "Teddy24",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FF66B2"
+  },
+  {
+    "Level": 60,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_33",
+    "AvatarName": "Workshop2 (3)",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#DBEDFB"
+  },
+      {
+    "Level": 61,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_79",
+    "AvatarName": "79_VaseFlowerGlass1 (27)",
+    "AvatarScale": 1.6,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FF8F8F"
+  },
+  {
+    "Level": 62,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_65",
+    "AvatarName": "L65_Children Toys1 (17)",
+    "AvatarScale": 1,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FDD2C1"
+  },
+  {
+    "Level": 63,
+    "PlayTime": 140,
+    "LevelPref": "LevelRoot_31",
+    "AvatarName": "Fruit8 (4)",
+    "AvatarScale": 2.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FFF5C0"
+  },
+   {
+    "Level": 64,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_17",
+    "AvatarName": "Snack6 (7)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#DBEDFB"
+  },
+   {
+    "Level": 65,
+    "PlayTime": 170,
+    "LevelPref": "LevelRoot_18",
+    "AvatarName": "Beauty5 (3)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8C8C8"
+  },
+   {
+    "Level": 66,
+    "PlayTime": 170,
+    "LevelPref": "LevelRoot_13",
+    "AvatarName": "Xmas9 (1)",
+    "AvatarScale": 0.9,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+  {
+    "Level": 67,
+    "PlayTime": 160,
+    "LevelPref": "LevelRoot_11",
+    "AvatarName": "Perfu3 (5)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FFF5C0"
+  },
+   {
+    "Level": 68,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_36",
+    "AvatarName": "Labo36 (4)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#A8D2D1"
+  },
+    {
+    "Level": 69,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_6",
+    "AvatarName": "Bag1 (13)",
+    "AvatarScale": 2.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+  {
+    "Level": 70,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_27",
+    "AvatarName": "Jewe12 (4)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#8ED0B5"
+  },
+   {
+    "Level": 71,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_28",
+    "AvatarName": "School2 (2)",
+    "AvatarScale": 1.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FDD2C1"
+  },
+  
+  {
+    "Level": 72,
+    "PlayTime": 170,
+    "LevelPref": "LevelRoot_24",
+    "AvatarName": "Lunar7",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FF8F8F"
+  },
+   
+  {
+    "Level": 73,
+    "PlayTime": 170,
+    "LevelPref": "LevelRoot_29",
+    "AvatarName": "Cake1 (2)",
+    "AvatarScale": 1.5,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#D6F1E2"
+  },
+  {
+    "Level": 74,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_16",
+    "AvatarName": "Girl11 (3)",
+    "AvatarScale": 1.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8D59D"
+  },
+   {
+    "Level": 75,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_32",
+    "AvatarName": "Kitchen10 (3)",
+    "AvatarScale": 1.8,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F882BD"
+  },
+  {
+    "Level": 76,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_5",
+    "AvatarName": "Beauty14 (3)",
+    "AvatarScale": 1,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#F8C8C8"
+  },  
+  {
+    "Level": 77,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_34",
+    "AvatarName": "Cookies5 (4)",
+    "AvatarScale": 2.2,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#FF8F8F"
+  },
+   {
+    "Level": 78,
+    "PlayTime": 170,
+    "LevelPref": "LevelRoot_30",
+    "AvatarName": "LittleG5 (2)",
+    "AvatarScale": 1,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#C4B4E3"
+  },  
+  {
+    "Level": 79,
+    "PlayTime": 180,
+    "LevelPref": "LevelRoot_38",
+    "AvatarName": "Elsa24 (1)",
+    "AvatarScale": 0.8,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#EBF6FC"
+  },
+  {
+    "Level": 80,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_40",
+    "AvatarName": "SoftDrink6 (7)",
+    "AvatarScale": 1.3,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#8ED0B5"
+  },
+  {
+    "Level": 81,
+    "PlayTime": 150,
+    "LevelPref": "LevelRoot_40",
+    "AvatarName": "SoftDrink6 (7)",
+    "AvatarScale": 1.3,
+    "AvatarPositionX": 0,
+    "AvatarPositionY": 0,
+    "AvatarBackgoundHexColor": "#8ED0B5"
+  }
+]

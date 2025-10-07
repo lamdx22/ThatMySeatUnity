@@ -1,0 +1,32 @@
+[
+  {
+    "PackageName": "hintpack",
+    "Rewards":[
+      {
+        "CodeName": "ITEM_Hint",
+        "Num": 10
+      }
+    ],
+    "ProductType": 1
+  },
+  {
+    "PackageName": "removeadinfi",
+    "Rewards":[
+      {
+        "CodeName": "ITEM_RemoveADInfi",
+        "Num": 1
+      }
+    ],
+    "ProductType": 0
+  },
+  {
+    "PackageName": "notimer",
+    "Rewards":[
+      {
+        "CodeName": "ITEM_NoTimer",
+        "Num": 1
+      }
+    ],
+    "ProductType": 0
+  }
+]
